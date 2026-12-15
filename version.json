@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "version": "1.13",
-  "notes": "• 모임에 '기타 모임'을 추가했습니다 (소규모 친교, 구역·속회, 성경공부, 식사 교제, 나들이, 생일·축하, 임원 모임).",
-  "apk": "apk/sacheon-prayer-1.13.apk",
-  "size": 11171014
+  "versionCode": 15,
+  "version": "1.14",
+  "notes": "• 기도문에서 포도·복숭아·자두 같은 작물 이름을 뺐습니다 (AI 기도문 포함).",
+  "apk": "apk/sacheon-prayer-1.14.apk",
+  "size": 11171010
 }
