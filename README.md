@@ -4,9 +4,9 @@
 
 ## 처음 설치
 
-1. 휴대폰에서 이 페이지의 **Releases → 최신 버전**으로 들어갑니다.
-2. `사천교회-대표기도-x.x.apk`를 눌러 내려받습니다.
-3. 파일을 열어 설치합니다. "출처를 알 수 없는 앱" 허용을 묻으면 허용합니다.
+1. 휴대폰에서 아래 주소를 엽니다 (최신 버전이 바로 내려받아집니다).
+   https://github.com/jejumoolay/sacheon-prayer-releases/raw/main/apk/sacheon-prayer-latest.apk
+2. 내려받은 파일을 열어 설치합니다. "출처를 알 수 없는 앱" 허용을 묻으면 허용합니다.
 
 ## 업데이트
 
