@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "version": "1.15",
-  "notes": "• Gemini AI 키 입력 화면을 새로 꾸몄습니다 (저장 상태 표시, 키 받는 방법 안내, 구글 AI Studio 바로 가기).",
-  "apk": "apk/sacheon-prayer-1.15.apk",
-  "size": 11171010
+  "versionCode": 17,
+  "version": "1.16",
+  "notes": "• 예배 기도 제목에 '각 기관과 성가대'를 추가했습니다. 마지막 '예배와 말씀' 바로 앞에 들어갑니다.",
+  "apk": "apk/sacheon-prayer-1.16.apk",
+  "size": 11187398
 }
