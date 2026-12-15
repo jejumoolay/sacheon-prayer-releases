@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "version": "1.14",
-  "notes": "• 기도문에서 포도·복숭아·자두 같은 작물 이름을 뺐습니다 (AI 기도문 포함).",
-  "apk": "apk/sacheon-prayer-1.14.apk",
+  "versionCode": 16,
+  "version": "1.15",
+  "notes": "• Gemini AI 키 입력 화면을 새로 꾸몄습니다 (저장 상태 표시, 키 받는 방법 안내, 구글 AI Studio 바로 가기).",
+  "apk": "apk/sacheon-prayer-1.15.apk",
   "size": 11171010
 }
