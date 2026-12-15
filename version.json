@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "version": "1.10",
-  "notes": "• AI 기도문에서도 ‘부활의 기쁨이 담긴 거룩한 주일 아침’ 표현을 쓰지 않도록 했습니다.",
-  "apk": "apk/sacheon-prayer-1.10.apk",
+  "versionCode": 12,
+  "version": "1.11",
+  "notes": "• 농사 기도가 지금 계절에 맞는 내용으로만 나옵니다.\n• 설·추석 연휴 앞뒤 주일에는 고향을 오가는 발걸음의 안전을 위한 기도가 들어갑니다.",
+  "apk": "apk/sacheon-prayer-1.11.apk",
   "size": 11171014
 }
