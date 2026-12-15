@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "version": "1.18",
-  "notes": "• 예배에 '가정예배'를 추가했습니다 (정기, 새해, 설·추석 명절, 추도예배, 생일·기념일, 이사·입주).",
-  "apk": "apk/sacheon-prayer-1.18.apk",
+  "versionCode": 20,
+  "version": "1.19",
+  "notes": "• 경조에 '추도예배'를 추가했습니다 (몇 주기, 가정·묘소·교회, 고인의 신앙생활 입력).",
+  "apk": "apk/sacheon-prayer-1.19.apk",
   "size": 11187398
 }
