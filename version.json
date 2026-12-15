@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "version": "1.4",
-  "notes": "• 앱 안 업데이트 기능 시험용 버전입니다. 이 창이 보이고 설치까지 되면 업데이트 기능이 잘 동작하는 것입니다.",
-  "apk": "apk/sacheon-prayer-1.4.apk",
-  "size": 23866525
+  "versionCode": 6,
+  "version": "1.5",
+  "notes": "• AI 기도문 만들기를 Google Gemini로 바꿨습니다. 교회정보 탭에 Gemini API 키를 넣어 주세요 (aistudio.google.com 에서 무료 발급).\n• 앱 크기가 절반으로 줄었습니다.",
+  "apk": "apk/sacheon-prayer-1.5.apk",
+  "size": 11154630
 }
