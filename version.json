@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "version": "1.7",
-  "notes": "• AI 기도문에 더 가벼운 모델을 먼저 써서 빨리 나오게 했습니다.\n• AI가 생각하는 동안에도 ‘생각하는 중…’이 보입니다.\n• 한 모델이 늦으면 다른 모델로 자동으로 다시 시도합니다.",
-  "apk": "apk/sacheon-prayer-1.7.apk",
+  "versionCode": 9,
+  "version": "1.8",
+  "notes": "• 기도문에서 ‘90여 년’ 같은 교회 햇수 표현을 빼고 ‘오랜 세월’로 바꿨습니다.",
+  "apk": "apk/sacheon-prayer-1.8.apk",
   "size": 11171014
 }
