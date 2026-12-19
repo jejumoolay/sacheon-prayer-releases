@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "version": "1.24",
-  "notes": "• Gemini 키가 AQ.로 시작하는 새 형식도 저장됩니다.",
-  "apk": "apk/sacheon-prayer-1.24.apk",
+  "versionCode": 26,
+  "version": "1.25",
+  "notes": "• 디자인을 새로 바꿨습니다 (따뜻한 종이 느낌). 만들기·보관함·교회정보 화면이 더 단정해졌습니다.",
+  "apk": "apk/sacheon-prayer-1.25.apk",
   "size": 11187410
 }
