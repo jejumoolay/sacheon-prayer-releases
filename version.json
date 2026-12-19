@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "version": "1.25",
-  "notes": "• 디자인을 새로 바꿨습니다 (따뜻한 종이 느낌). 만들기·보관함·교회정보 화면이 더 단정해졌습니다.",
-  "apk": "apk/sacheon-prayer-1.25.apk",
+  "versionCode": 27,
+  "version": "1.26",
+  "notes": "• 글자를 크게 쓰는 폰에서 종류 이름이 잘리던 문제를 고쳤습니다.\n• 분량 버튼, 메뉴, 버튼들이 글자 크기에 맞춰 늘어나도록 정리했습니다.",
+  "apk": "apk/sacheon-prayer-1.26.apk",
   "size": 11187410
 }
